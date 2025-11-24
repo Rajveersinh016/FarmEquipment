@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "52297120032",
+    "project_id": "farmequipment-5539f",
+    "storage_bucket": "farmequipment-5539f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:52297120032:android:60d11a9e3ca61bb8fcbf45",
+        "android_client_info": {
+          "package_name": "com.example.farmequipment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6e_eVKU50YSVyiMZXLdafRn_0u-oSBfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

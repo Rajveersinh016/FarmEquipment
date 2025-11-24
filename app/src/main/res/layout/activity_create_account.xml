@@ -110,7 +110,7 @@
         android:layout_marginStart="40dp"
         android:layout_marginEnd="53dp"
         android:background="@drawable/custom_edit_text"
-        android:inputType="textEmailAddress|phone"
+        android:inputType="textEmailAddress"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView2" />
@@ -165,13 +165,13 @@
         android:layout_marginStart="41dp"
         android:layout_marginEnd="52dp"
         android:background="@drawable/custom_edit_text"
-        android:inputType="textPassword|numberPassword"
+        android:inputType="phone"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView4" />
 
     <Button
-        android:id="@+id/login_button"
+        android:id="@+id/Create_Account_button"
         android:layout_width="300dp"
         android:layout_height="50dp"
         android:layout_marginStart="46dp"
@@ -192,7 +192,7 @@
         android:layout_marginTop="17dp"
         android:shadowColor="@color/black"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/login_button" />
+        app:layout_constraintTop_toBottomOf="@+id/Create_Account_button" />
 
     <TextView
         android:id="@+id/textView5"
@@ -203,7 +203,7 @@
         android:text="i accept the"
         android:textSize="15dp"
         app:layout_constraintStart_toEndOf="@+id/checkBox"
-        app:layout_constraintTop_toBottomOf="@+id/login_button">
+        app:layout_constraintTop_toBottomOf="@+id/Create_Account_button">
 
     </TextView>
 
@@ -219,7 +219,7 @@
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/textView5"
-        app:layout_constraintTop_toBottomOf="@+id/login_button">
+        app:layout_constraintTop_toBottomOf="@+id/Create_Account_button">
 
     </TextView>
 
